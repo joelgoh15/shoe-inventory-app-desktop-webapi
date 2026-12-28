@@ -11,7 +11,17 @@
   </ul>
 </p>
 
-<p>Main technoloogy stack used in project: C#, LINQ, Web-API.</p>
+<p>
+  Technology stacks and approach used:
+  <ul>
+    <li>C#</li>
+    <li>LINQ</li>
+    <li>Synchronous Web-API(RESTful)</li>
+	  <li>Windows Forms Application</li>
+    <li>MSSQL Database</li>
+    <li>.NET Framework 4.7.2</li>
+  </ul>
+</p>
 
 <p>
   How to run application:
