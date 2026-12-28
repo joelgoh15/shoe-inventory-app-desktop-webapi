@@ -11,6 +11,13 @@
   </ul>
 </p>
 
-<p>Tech stack in brief: C#, LINQ, Web-API.</p>
+<p>Main technoloogy stack used in project: C#, LINQ, Web-API.</p>
+
+<p>
+  How to run application: <br/>
+  1. Microsoft Visual Studio 2022 IDE. <br/>
+  2. Double click "desktop_web_proj1.sln" to open project. <br/>
+  3. Select "Start" button.
+</p>
 
 
