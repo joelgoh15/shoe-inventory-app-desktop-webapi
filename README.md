@@ -7,7 +7,7 @@
 <p>This solution is divided into two sections:
   <ul>
     <li>Section 1: Server side project that contains Web-API and a database. Web-API for C.R.U.D operation. Project name is "shoe_inventory_desktop_webapi".</li>
-    <li>Section 2: Client side project that calls/integrate with Web-API.Console application. Project name is "desktop_web_proj1".</li>
+    <li>Section 2: Client side project that calls/integrate with Web-API. Console application. Project name is "desktop_web_proj1".</li>
   </ul>
 </p>
 
