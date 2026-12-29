@@ -28,7 +28,7 @@
   <ol>
     <li>Microsoft Visual Studio 2022 IDE.</li>
     <li>Double click "desktop_web_proj1.sln" to open project.</li>
-    <li>Select "Start" button.</li>
+    <li>Select "Start" button (or press the F5 button on keyboard).</li>
   </ol>
 </p>
 
